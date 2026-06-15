@@ -17,7 +17,7 @@ def send_request(path="/"):
     client_socket.send(request.encode())
 
     # receive response
-    response = client_socket.recv(4096).decode()
+    response = client_socket.recv(1024).decode()
 
     print("\n===== SERVER RESPONSE =====\n")
     print(response)

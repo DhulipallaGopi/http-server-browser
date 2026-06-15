@@ -13,7 +13,7 @@ def handle_client(client_socket, client_address):
     try:
         print(f"[THREAD] Handling {client_address}")
 
-        request = client_socket.recv(4096).decode()
+        request = client_socket.recv(1024).decode()
 
         if not request:
             client_socket.close()
